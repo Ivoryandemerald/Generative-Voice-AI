@@ -1,0 +1,10 @@
+backend/static/
+# dotenv file
+.env
+
+# sentence files
+scripts/links.csv
+scripts/sentences.csv
+# data processed to populate the DB
+scripts/*.jsonl
+scripts/*.tsv
